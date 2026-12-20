@@ -1,6 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ruff_cache/
 
-# Models & data
+# Jupyter
+.ipynb_checkpoints/
+
+# 환경 변수
+.env
+.env.*
+!.env.example
+
+# IDE
+.idea/
+.vscode/
+
+# 데이터와 가중치, 공개 레포라 폴더 안 파일은 전부 제외하고 자리(.gitkeep)만 커밋
+/data/*
+!/data/.gitkeep
+/models/*
+!/models/.gitkeep
 *.pt
+*.pth
+*.bin
+*.ckpt
+*.onnx
 *.safetensors
-models/
-data/
+
+# data 밖에 둔 데이터 파일도 제외, 꼭 올릴 가짜 데이터는 git add -f
+*.csv
+*.tsv
+*.jsonl
+*.parquet
+*.xlsx
+*.pkl
+
+# 학습 도구가 만드는 체크포인트와 로그
+checkpoint-*/
+runs/
+wandb/
+mlruns/
