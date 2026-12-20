@@ -1,1 +1,3 @@
 * text=auto eol=lf
+# 커밋할 때 노트북 출력 제거, 클론마다 nbstripout --install 한 번 필요
+*.ipynb filter=nbstripout diff=ipynb
